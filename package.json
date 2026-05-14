@@ -1,0 +1,44 @@
+{
+  "name": "@ojesusmp/customer-experience-council",
+  "version": "1.0.0",
+  "description": "Four-seat customer-experience council (Bezos, Brown, Norman, Solomon) for visitor and customer-facing decisions. Specialized trigger; not a universal blocker. Claude Code skill.",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "decision-support",
+    "customer-experience",
+    "ux",
+    "council"
+  ],
+  "homepage": "https://github.com/ojesusmp/Customer_Experience_Council",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ojesusmp/Customer_Experience_Council.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ojesusmp/Customer_Experience_Council/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Orlando Molina",
+    "url": "https://github.com/ojesusmp"
+  },
+  "contributors": [
+    {
+      "name": "TruePointAgents",
+      "url": "https://github.com/ojesusmp"
+    }
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "install.cjs"
+  ],
+  "scripts": {
+    "postinstall": "node install.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

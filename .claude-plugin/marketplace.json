@@ -1,0 +1,28 @@
+{
+  "name": "customer-experience-council",
+  "owner": {
+    "name": "Orlando Molina",
+    "url": "https://github.com/ojesusmp"
+  },
+  "metadata": {
+    "description": "TruePointAgents marketplace hosting the customer-experience-council Claude Code skill.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "customer-experience-council",
+      "source": ".",
+      "description": "Four-seat customer-experience council (Bezos, Brown, Norman, Solomon). Specialized trigger — fires only on visitor/customer-facing decisions. NOT a universal blocker.",
+      "version": "1.0.0",
+      "category": "decision-support",
+      "tags": ["customer-experience", "ux", "trust", "affordance", "visitor", "council"],
+      "license": "MIT",
+      "homepage": "https://github.com/ojesusmp/Customer_Experience_Council",
+      "repository": "https://github.com/ojesusmp/Customer_Experience_Council",
+      "author": {
+        "name": "Orlando Molina",
+        "url": "https://github.com/ojesusmp"
+      }
+    }
+  ]
+}
