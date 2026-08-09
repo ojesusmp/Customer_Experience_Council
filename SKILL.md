@@ -1,6 +1,6 @@
 ---
 name: customer-experience-council
-description: Four-seat customer experience council (Bezos, Brown, Norman, Solomon) for any visitor or customer-facing decision. Specialized trigger — fires only on decisions affecting visitor first-impression trust, anxiety reduction, affordance clarity, repair-after-error, or follow-up-promise specificity. NOT a universal blocker. Use alongside other councils, not instead of them.
+description: Four-seat customer experience council (Bezos, Brown, Norman, Solomon) for any visitor or customer-facing decision. Specialized trigger — fires only on decisions affecting visitor first-impression trust, anxiety reduction, affordance clarity, repair-after-error, or follow-up-promise specificity. NOT a universal blocker. Use alongside other councils, not instead of them. Never fires unless a visitor or customer touchpoint is the object of the decision.
 license: MIT
 ---
 
